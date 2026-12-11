@@ -18,3 +18,6 @@ Overview of custom items, leadership mechanics, and diplomatic states in **Civil
 * **Allied:** `Prefix color is blue.`
 * **At War:** `Prefix color is red.`
 * **Self:** `Prefix color is green.`
+
+## Chunk Claiming
+* **Purpose:** Claiming chunks has no gameplay effect and only serves to announce your territory.  Upon entering a claimed chunk, the nation name will appear based upon the prefix color.  If multiple nations have claimed the same chunk, it will say Disputed.
