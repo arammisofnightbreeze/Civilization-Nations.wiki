@@ -10,5 +10,5 @@ Welcome to the official documentation for **Civilization: Nations** (`nationsmod
 * [[Configuration]] — Server config options and data storage
 
 ## Links
-* [CurseForge Page](https://www.curseforge.com/minecraft/mc-mods/civilization-nations/)
+* [CurseForge Page](https://www.curseforge.com/minecraft/mc-mods/civilization-nations/preview)
 * [Report an Issue](https://github.com/ArammisNightshade/Civilization-Nations/issues)
