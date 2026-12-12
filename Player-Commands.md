@@ -14,7 +14,7 @@ Commands available to regular players and nation leaders. Replace `<angled>` par
 | `/nation disband` |  | `Disbands your nation.  Must be a leader to do so.` |
 | `/nation renameName` | <name> | `Changes your nation's name.` |
 | `/nation renamePrefix` | <prefix> | `Changes your nation's prefix.` |
-| `/nc` | <message> | `Private nation chat.`
+| `/nc` | `<message>` | `Private nation chat.`
 
 ## QOL Commands
 
