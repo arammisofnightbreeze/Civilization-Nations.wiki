@@ -3,12 +3,12 @@
 This guide covers installing **Civilization: Nations** (`nationsmod`) and founding your first nation in-game.
 
 ## Requirements
-* **Minecraft:** `1.21.x`
-* **Mod Loader:** NeoForge (`21.1.268` or compatible `1.21.x` build)
+* **Minecraft:** `1.21.1`
+* **Mod Loader:** NeoForge (`21.1.268` or compatible `1.21.1` build)
 * **Installation:** Required on both the **client** and the **server**
 
 ## Installing the Mod
-1. Install NeoForge for Minecraft `1.21.x`.
+1. Install NeoForge for Minecraft `1.21.1`.
 2. Download the latest `nationsmod` `.jar` from CurseForge or GitHub Releases.
 3. Place the `.jar` file into your `mods/` folder on both the server and every connecting client.
 4. Launch the game or restart the server.
