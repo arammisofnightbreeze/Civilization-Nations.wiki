@@ -1,6 +1,6 @@
 # Civilization: Nations Wiki
 
-Welcome to the official documentation for **Civilization: Nations** (`nationsmod`) for Minecraft **1.21.x** (NeoForge).
+Welcome to the official documentation for **Civilization: Nations** (`nationsmod`) for Minecraft **1.21.1** (NeoForge).
 
 ## Quick Links
 * [[Getting Started]] — How to found a nation and invite founding members
